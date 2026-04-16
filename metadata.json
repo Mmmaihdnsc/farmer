@@ -1,0 +1,8 @@
+{
+  "name": "Smart Farm AI",
+  "description": "AI-powered crop recommendation system using soil data and local weather patterns.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
